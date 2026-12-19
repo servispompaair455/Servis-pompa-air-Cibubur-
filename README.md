@@ -18,3 +18,11 @@ Solusi jasa servis pompa air Cibubur untuk pompa mati, air mampet, dan instalasi
 - Robots: `robots.txt`
 - Sitemap: `sitemap.xml`
 - URL GitHub Pages: https://servispompaair455.github.io/Servis-pompa-air-Cibubur-
+
+### Meminta Google mengindeks situs
+
+1. Tambahkan URL GitHub Pages sebagai properti **URL prefix** di Google Search Console dan verifikasi kepemilikan.
+2. Kirim sitemap `https://servispompaair455.github.io/Servis-pompa-air-Cibubur-/sitemap.xml`.
+3. Gunakan **Inspeksi URL** untuk meminta pengindeksan halaman utama.
+
+Pengindeksan dan waktu kemunculan di hasil Google ditentukan oleh Google; sitemap membantu penemuan halaman, tetapi tidak menjamin halaman akan diindeks.
