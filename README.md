@@ -2,7 +2,7 @@
 
 Solusi jasa servis pompa air Cibubur untuk pompa mati, air mampet, dan instalasi baru. Juga melayani jasa pengeboran sumur dengan teknisi berpengalaman.
 
-**Website resmi:** https://servispompaaircibubur20.blogspot.com/
+**Website GitHub Pages:** https://servispompaair455.github.io/Servis-pompa-air-Cibubur-/
 
 ## Layanan
 
@@ -17,6 +17,4 @@ Solusi jasa servis pompa air Cibubur untuk pompa mati, air mampet, dan instalasi
 - Halaman statis: `index.html`
 - Robots: `robots.txt`
 - Sitemap: `sitemap.xml`
-- Sitemap Blogspot: https://servispompaaircibubur20.blogspot.com/sitemap.xml
-- Robots Blogspot: https://servispompaaircibubur20.blogspot.com/robots.txt
-- Versi mobile: https://servispompaaircibubur20.blogspot.com/?m=1
+- URL GitHub Pages: https://servispompaair455.github.io/Servis-pompa-air-Cibubur-
