@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://servispompaaircibubur20.blogspot.com/sitemap.xml
