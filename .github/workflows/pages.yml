@@ -2,7 +2,7 @@ name: Deploy static website to GitHub Pages
 
 on:
   push:
-    branches: ["supreme-waffle"]
+    branches: ["main"]
   workflow_dispatch:
 
 permissions:
