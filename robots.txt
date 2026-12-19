@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://servispompaaircibubur20.blogspot.com/sitemap.xml
+Sitemap: https://servispompaair455.github.io/Servis-pompa-air-Cibubur-/sitemap.xml
