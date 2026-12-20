@@ -4,6 +4,8 @@ Solusi jasa servis pompa air Cibubur untuk pompa mati, air mampet, dan instalasi
 
 **Website GitHub Pages:** https://servispompaair455.github.io/Servis-pompa-air-Cibubur-/
 
+**Dokumentasi API:** https://servispompaair455.github.io/Servis-pompa-air-Cibubur-/api.html
+
 ## Layanan
 
 - Servis dan perbaikan pompa air
@@ -15,9 +17,10 @@ Solusi jasa servis pompa air Cibubur untuk pompa mati, air mampet, dan instalasi
 ## SEO dan indeks
 
 - Halaman statis: `index.html`
+- Dokumentasi API statis: `api.html`
 - Robots: `robots.txt`
 - Sitemap: `sitemap.xml`
-- URL GitHub Pages: https://servispompaair455.github.io/Servis-pompa-air-Cibubur-
+- URL GitHub Pages: https://servispompaair455.github.io/Servis-pompa-air-Cibubur-/
 
 ### Meminta Google mengindeks situs
 

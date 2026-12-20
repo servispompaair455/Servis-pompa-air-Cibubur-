@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Dokumentasi API | Servis Pompa Air Cibubur</title>
+    <meta name="description" content="Dokumentasi API dan integrasi layanan untuk situs Servis Pompa Air Cibubur.">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://servispompaair455.github.io/Servis-pompa-air-Cibubur-/api.html">
+    <meta name="theme-color" content="#0b6bcb">
+    <style>
+      :root { color-scheme: light; --blue: #0b6bcb; --navy: #12324a; --light: #eef7ff; --border: #dcecf7; }
+      * { box-sizing: border-box; }
+      body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; color: var(--navy); line-height: 1.6; background: #fff; }
+      .container { max-width: 960px; margin: 0 auto; }
+      header { background: linear-gradient(135deg, #083c78, var(--blue)); color: white; padding: 2.5rem 1.25rem; }
+      header p { max-width: 700px; }
+      nav { display: flex; flex-wrap: wrap; gap: 1rem; margin-top: 1rem; }
+      nav a { color: white; }
+      main { padding: 2.5rem 1.25rem; }
+      h1, h2, h3 { line-height: 1.2; }
+      h1 { margin: 0 0 .75rem; }
+      section { margin-bottom: 2.5rem; }
+      .notice, .card { background: var(--light); border: 1px solid var(--border); border-radius: 12px; padding: 1.25rem; }
+      .notice { border-left: 4px solid var(--blue); }
+      .grid { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
+      code, pre { font-family: ui-monospace, SFMono-Regular, Consolas, monospace; }
+      pre { overflow-x: auto; background: #102a43; color: #f7fbff; border-radius: 10px; padding: 1rem; }
+      table { width: 100%; border-collapse: collapse; }
+      th, td { text-align: left; border: 1px solid var(--border); padding: .75rem; vertical-align: top; }
+      th { background: var(--light); }
+      footer { padding: 1.5rem 1.25rem; background: var(--navy); color: white; text-align: center; }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div class="container">
+        <h1>Dokumentasi API</h1>
+        <p>Informasi integrasi publik untuk website Servis Pompa Air Cibubur.</p>
+        <nav aria-label="Navigasi halaman">
+          <a href="index.html">Beranda</a>
+          <a href="#status">Status layanan</a>
+          <a href="#integrasi">Integrasi</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container">
+      <section id="status">
+        <h2>Status API</h2>
+        <div class="notice">
+          <strong>Website ini saat ini statis.</strong>
+          Belum ada API server atau endpoint server-side yang aktif. Halaman ini menyediakan informasi integrasi yang dapat digunakan saat API backend diaktifkan.
+        </div>
+      </section>
+
+      <section>
+        <h2>Data layanan publik</h2>
+        <div class="grid">
+          <article class="card">
+            <h3>Layanan</h3>
+            <ul>
+              <li>Servis dan perbaikan pompa air</li>
+              <li>Instalasi pompa air baru</li>
+              <li>Pengeboran sumur</li>
+            </ul>
+          </article>
+          <article class="card">
+            <h3>Wilayah</h3>
+            <p>Cibubur dan wilayah sekitarnya.</p>
+          </article>
+          <article class="card">
+            <h3>Format</h3>
+            <p>Integrasi backend yang direkomendasikan menggunakan JSON dan autentikasi API key.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="integrasi">
+        <h2>Skema integrasi yang direkomendasikan</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Endpoint</th>
+              <th>Metode</th>
+              <th>Deskripsi</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><code>/api/v1/status</code></td>
+              <td>GET</td>
+              <td>Memeriksa status API.</td>
+            </tr>
+            <tr>
+              <td><code>/api/v1/services</code></td>
+              <td>GET</td>
+              <td>Menampilkan daftar layanan.</td>
+            </tr>
+            <tr>
+              <td><code>/api/v1/requests</code></td>
+              <td>POST</td>
+              <td>Menerima permintaan layanan dari pelanggan.</td>
+            </tr>
+          </tbody>
+        </table>
+
+        <h3>Contoh respons <code>/api/v1/status</code></h3>
+        <pre><code>{
+  "status": "ok",
+  "service": "servis-pompa-air-cibubur",
+  "timestamp": "2026-12-20T12:12:06Z"
+}</code></pre>
+
+        <h3>Contoh permintaan <code>POST /api/v1/requests</code></h3>
+        <pre><code>{
+  "name": "Nama pelanggan",
+  "phone": "628xxxxxxxxxx",
+  "area": "Cibubur",
+  "service": "Servis pompa air",
+  "message": "Pompa tidak mengeluarkan air"
+}</code></pre>
+      </section>
+
+      <section>
+        <h2>Keamanan</h2>
+        <p>Jangan menaruh API key rahasia, token, atau data pelanggan langsung pada file frontend. Gunakan backend proxy atau serverless function untuk menyimpan kredensial dan memvalidasi permintaan.</p>
+      </section>
+    </main>
+
+    <footer>
+      <small>Servis Pompa Air Cibubur</small>
+    </footer>
+  </body>
+</html>
